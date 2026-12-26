@@ -1,0 +1,32 @@
+{
+  "light": {
+    "texts": [
+      "please turn on the knight",
+      "please turn on the light"
+    ],
+    "scores": [
+      -5.784548527002334,
+      -2.2366127550601957
+    ]
+  },
+  "see": {
+    "texts": [
+      "i would like to sea you",
+      "i would like to see you"
+    ],
+    "scores": [
+      -5.790929861366749,
+      -2.554701291142919
+    ]
+  },
+  "library": {
+    "texts": [
+      "the library opens at nine",
+      "the library opens at mine"
+    ],
+    "scores": [
+      -5.747372978925705,
+      -7.661622953414917
+    ]
+  }
+}

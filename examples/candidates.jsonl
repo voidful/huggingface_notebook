@@ -1,0 +1,3 @@
+{"id":"light","candidates":[{"text":"please turn on the knight","asr_score":-1.0},{"text":"please turn on the light","asr_score":-1.12}]}
+{"id":"see","candidates":[{"text":"i would like to sea you","asr_score":-1.0},{"text":"i would like to see you","asr_score":-1.1}]}
+{"id":"library","candidates":[{"text":"the library opens at nine","asr_score":-0.6},{"text":"the library opens at mine","asr_score":-1.3}]}
