@@ -8,6 +8,8 @@
 Run the notebooks from the repository root so the `examples` files are
 available. Both paths support CPU. Neither requires microphone access.
 
+[Input examples](examples) · [Rescoring](rescore.py) · [Tests](test_rescore.py)
+
 ## Compare English candidates offline
 
 With just Python, validate the [input rows](examples/candidates.jsonl)
